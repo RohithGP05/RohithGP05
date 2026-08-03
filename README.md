@@ -8,6 +8,7 @@
   </p>
 
   <p>
+    <a href="https://rohith-g-prakash.netlify.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=00C7B7" alt="Portfolio Website"/></a>
     <a href="https://linkedin.com/in/rohithgp"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
     <a href="mailto:rohithgprakash28@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
     <a href="https://github.com/RohithGP05"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
@@ -80,6 +81,7 @@
 
 ### 📫 Connect & Collaborate
 
+- **Portfolio Website**: [rohith-g-prakash.netlify.app](https://rohith-g-prakash.netlify.app)
 - **LinkedIn**: [in/rohithgp](https://linkedin.com/in/rohithgp)
 - **Email**: [rohithgprakash28@gmail.com](mailto:rohithgprakash28@gmail.com)
 - **GitHub**: [github.com/RohithGP05](https://github.com/RohithGP05)
